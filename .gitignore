@@ -26,3 +26,6 @@ __pycache__/
 # ML models
 *.safetensors
 *.pkl
+
+.streamlit/secrets.toml
+frontend/.streamlit/secrets.toml
